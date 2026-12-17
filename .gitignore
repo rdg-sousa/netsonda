@@ -1,0 +1,24 @@
+
+# Ambiente Python
+.venv/
+__pycache__/
+*.pyc
+
+# Banco de dados e arquivos temporarios
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Credenciais e configuracoes privadas
+.env
+.env.*
+!.env.example
+net_config.py
+/config.py
+secrets.py
+
+# Arquivos do Windows
+Thumbs.db
+.DS_Store
+relatorio_24h.csv
